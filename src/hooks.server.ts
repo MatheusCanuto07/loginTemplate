@@ -5,6 +5,7 @@ import type {UserPermissions} from "$lib";
 //No handle, você precisa retornar uma resposta de redirecionamento
 export const handle: Handle = async ({ event, resolve }) => {
     const publicPaths = ['/login', '/cadastro', 'esquecisenha'];
+    //console.log(event.url.pathname);
     if (publicPaths.includes(event.url.pathname)) {
         return resolve(event);
     }
